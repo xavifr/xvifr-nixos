@@ -13,10 +13,10 @@
 
   config = lib.mkIf config.modules.developer-tools.enable {
 
-
     environment.systemPackages = with pkgs; [
       #anycubic-slicer
       #vscode
+      appimage-run
       slack
       buf
       openbao
