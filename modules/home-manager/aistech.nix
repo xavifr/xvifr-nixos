@@ -241,42 +241,42 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    matchBlocks = {
+    settings = {
       "*" = {
-        addKeysToAgent = "yes";
+        AddKeysToAgent = "yes";
       };
       "github.com" = {
-        hostname = "github.com";
-        identityFile = secrets.secret_as-xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        HostName = "github.com";
+        IdentityFile = secrets.secret_as-xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
       "ssh.bitbucket.org" = {
-        #hostname = "github.com";
-        identityFile = secrets.secret_as-xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        #HostName = "github.com";
+        IdentityFile = secrets.secret_as-xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
       "p.github.com" = {
-        addKeysToAgent = "no";
-        hostname = "github.com";
-        identityAgent = "none";
-        identityFile = secrets.secret_xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        AddKeysToAgent = "no";
+        HostName = "github.com";
+        IdentityAgent = "none";
+        IdentityFile = secrets.secret_xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
       "192.168.14.254" = {
-        addKeysToAgent = "no";
-        identityAgent = "none";
-        identityFile = secrets.secret_xvi_ssh_key.path;
-        user = "xavier";
-        port = 1179;
+        AddKeysToAgent = "no";
+        IdentityAgent = "none";
+        IdentityFile = secrets.secret_xvi_ssh_key.path;
+        User = "xavier";
+        Port = 1179;
       };
       "192.168.14.21" = {
-        addKeysToAgent = "no";
-        identityAgent = "none";
-        identityFile = secrets.secret_xvi_ssh_key.path;
-        user = "xavier";
+        AddKeysToAgent = "no";
+        IdentityAgent = "none";
+        IdentityFile = secrets.secret_xvi_ssh_key.path;
+        User = "xavier";
       };
     };
   };

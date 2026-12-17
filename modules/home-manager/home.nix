@@ -60,28 +60,28 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    matchBlocks = {
+    settings = {
       "*" = {
-        addKeysToAgent = "yes";
+        AddKeysToAgent = "yes";
       };
       "github.com" = {
-        hostname = "github.com";
-        identityFile = secrets.secret_xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        HostName = "github.com";
+        IdentityFile = secrets.secret_xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
       "as.bitbucket.org" = {
-        hostname = "github.com";
-        identityFile = secrets.secret_as-xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        HostName = "github.com";
+        IdentityFile = secrets.secret_as-xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
       "as.github.com" = {
-        addKeysToAgent = "no";
-        hostname = "github.com";
-        identityFile = secrets.secret_as-xvi_ssh_key.path;
-        user = "git";
-        port = 22;
+        AddKeysToAgent = "no";
+        HostName = "github.com";
+        IdentityFile = secrets.secret_as-xvi_ssh_key.path;
+        User = "git";
+        Port = 22;
       };
     };
   };

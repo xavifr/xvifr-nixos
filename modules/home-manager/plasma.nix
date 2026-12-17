@@ -12,8 +12,8 @@ let
 
   # Fetch plasma-manager
   plasma-manager = builtins.fetchTarball {
-    url = "https://github.com/nix-community/plasma-manager/archive/a524a6160e6df89f7673ba293cf7d78b559eb1a5.tar.gz";
-    sha256 = "0ddrh3ply4jxkzg5961f6f9p5h1ivwqswy3b01wwgn5azzn2kcvg";
+    url = "https://github.com/nix-community/plasma-manager/archive/d6a5bbf2124e734318b295fc6ed482611bf210dc.tar.gz";
+    sha256 = "0f3gl2cm0c3cibx90wp9c0dgdmz7jqb5n1vyi9wabrdhkzkqqj37";
   };
 in
 {
