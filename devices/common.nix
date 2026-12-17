@@ -240,6 +240,7 @@
       gc = "git commit";
       gcm = "git commit -m";
       gca = "git commit --amend";
+      gcan = "git commit --amend --no-edit";
 
       gsw = "git switch";
       gr = "git restore";
